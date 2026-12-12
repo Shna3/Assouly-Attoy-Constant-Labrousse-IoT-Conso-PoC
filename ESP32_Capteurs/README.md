@@ -15,7 +15,7 @@ Matériel :
 - LED
 - bouton
 
-GPIO25 : bouton
-GPIO26 : LED
-GPIO21 : SDA
-GPIO22 : SCL
+- GPIO25 : bouton
+- GPIO26 : LED
+- GPIO21 : SDA
+- GPIO22 : SCL
