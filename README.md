@@ -46,3 +46,28 @@ Avant de téléverser les programmes sur les cartes, modifier les identifiants W
 
 const char* ssid = "ssid";
 const char* password = "password";
+
+## Utilisation
+- Démarrer l'ESP32 serveur.
+- Relever son adresse IP dans le moniteur série.
+- Mettre à jour l'adresse IP dans le code de l'ESP32 capteur.
+- Démarrer l'ESP32 capteur.
+- Ouvrir un navigateur et accéder à l'adresse IP de l'ESP32 serveur pour consulter les mesures.
+
+## Limitations
+
+Cette Proof of Concept implémente uniquement les mesures fournies par le BME680.
+
+Les capteurs suivants, envisagés dans le cahier des charges initial, n'ont pas été implémentés :
+
+- Capteur UV ;
+- Capteur de particules fines.
+
+## Évolutions possibles
+
+- Historique des mesures
+- Graphiques d'évolution des données
+- Intégration de l'API Weatherstack
+- Conseils automatiques d'aération
+- Notifications par e-mail
+- Optimisations énergétiques entre les mesures (Light Sleep / Deep Sleep)
