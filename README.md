@@ -27,18 +27,18 @@ Proof of Concept d'une station connectée de surveillance de la qualité de l'ai
 
 Carte chargée de :
 
-    récupérer les mesures du BME680 ;
-    afficher les valeurs sur le LCD ;
-    gérer les alertes via une LED ;
-    envoyer les mesures à l'ESP32 serveur.
+    Récupérer les mesures du BME680 ;
+    Afficher les valeurs sur le LCD ;
+    Gérer les alertes via une LED ;
+    Envoyer les mesures à l'ESP32 serveur.
 
 ### ESP32_Serveur
 
 Carte chargée de :
 
-    recevoir les mesures envoyées par l'ESP32 capteur ;
-    stocker les dernières valeurs reçues ;
-    héberger une page Web affichant les mesures en temps réel.
+    Recevoir les mesures envoyées par l'ESP32 capteur ;
+    Stocker les dernières valeurs reçues ;
+    Héberger une page Web affichant les mesures en temps réel.
 
 ## Configuration
 
