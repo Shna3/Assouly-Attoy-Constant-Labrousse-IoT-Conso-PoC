@@ -4,22 +4,22 @@ Proof of Concept d'une station connectée de surveillance de la qualité de l'ai
 
 ## Fonctionnalités
 
-    Mesure de la température
-    Mesure de l'humidité
-    Mesure de la pression atmosphérique
-    Mesure de la résistance gaz (BME680)
-    Affichage local sur écran LCD I2C
-    Alerte visuelle par LED
-    Transmission des mesures par Wi-Fi entre deux ESP32
-    Tableau de bord Web accessible depuis un navigateur
+- Mesure de la température
+- Mesure de l'humidité
+- Mesure de la pression atmosphérique
+- Mesure de la résistance gaz (BME680)
+- Affichage local sur écran LCD I2C
+- Alerte visuelle par LED
+- Transmission des mesures par Wi-Fi entre deux ESP32
+- Tableau de bord Web accessible depuis un navigateur
 
 ## Matériel utilisé
 
-    ESP32 x2
-    Capteur BME680
-    Écran LCD I2C 20x4
-    LED
-    Bouton poussoir
+- ESP32 x2
+- Capteur BME680
+- Écran LCD I2C 20x4
+- LED
+- Bouton poussoir
 
 ## Structure du projet
 
@@ -27,18 +27,18 @@ Proof of Concept d'une station connectée de surveillance de la qualité de l'ai
 
 Carte chargée de :
 
-    Récupérer les mesures du BME680 ;
-    Afficher les valeurs sur le LCD ;
-    Gérer les alertes via une LED ;
-    Envoyer les mesures à l'ESP32 serveur.
+- Récupérer les mesures du BME680 ;
+- Afficher les valeurs sur le LCD ;
+- Gérer les alertes via une LED ;
+- Envoyer les mesures à l'ESP32 serveur.
 
 ### ESP32_Serveur
 
 Carte chargée de :
 
-    Recevoir les mesures envoyées par l'ESP32 capteur ;
-    Stocker les dernières valeurs reçues ;
-    Héberger une page Web affichant les mesures en temps réel.
+- Recevoir les mesures envoyées par l'ESP32 capteur ;
+- Stocker les dernières valeurs reçues ;
+- Héberger une page Web affichant les mesures en temps réel.
 
 ## Configuration
 
